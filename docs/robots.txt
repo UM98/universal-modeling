@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://um98.github.io/universal-modeling/sitemap.xml
