@@ -6,6 +6,10 @@
     --border: #e2e8f0;
     --accent: #1d4ed8;
     --accent-soft: #eff6ff;
+    --amber-bg: #fffbeb;
+    --amber-border: #f59e0b;
+    --red-accent: #b91c1c;
+    --amber-ink: #78350f;
     --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
@@ -23,6 +27,68 @@ body {
     max-width: 1180px;
     margin: 0 auto;
     padding: 0 1.25rem;
+}
+
+/* Compact Amber/Red YMYL & Methodological Banner */
+.ymyl-banner {
+    background: var(--amber-bg);
+    border-bottom: 2px solid var(--amber-border);
+    border-top: 3px solid var(--red-accent);
+    color: var(--amber-ink);
+    font-size: 0.82rem;
+}
+
+.ymyl-details {
+    padding: 0.45rem 0;
+}
+
+.ymyl-summary {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    cursor: pointer;
+    list-style: none;
+}
+
+.ymyl-summary::-webkit-details-marker {
+    display: none;
+}
+
+.ymyl-badge {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    font-weight: 700;
+    background: var(--red-accent);
+    color: #ffffff;
+    padding: 0.14rem 0.5rem;
+    border-radius: 3px;
+    letter-spacing: 0.04em;
+    flex-shrink: 0;
+}
+
+.ymyl-short {
+    flex: 1;
+    min-width: 240px;
+    font-weight: 500;
+}
+
+.ymyl-toggle-hint {
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--red-accent);
+    text-decoration: underline;
+    flex-shrink: 0;
+}
+
+.ymyl-expanded {
+    margin-top: 0.55rem;
+    padding-top: 0.55rem;
+    border-top: 1px dashed rgba(180, 83, 9, 0.35);
+    color: #451a03;
+    font-size: 0.81rem;
+    line-height: 1.55;
 }
 
 .hero-header {
@@ -103,7 +169,7 @@ body {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
     gap: 1.5rem;
-    padding: 2.25rem 0 3rem;
+    padding: 2.25rem 0 2rem;
 }
 
 .study-card {
@@ -195,6 +261,68 @@ body {
     font-size: 0.8rem;
     font-weight: 600;
     color: var(--accent);
+}
+
+/* Research Collaboration Callout Section */
+.collab-section {
+    padding: 0.5rem 0 3rem;
+}
+
+.collab-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    padding: 1.5rem 1.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+.collab-copy {
+    max-width: 680px;
+}
+
+.collab-kicker {
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 0.06em;
+    margin-bottom: 0.3rem;
+}
+
+.collab-title {
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 0.4rem;
+}
+
+.collab-desc {
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.collab-btn {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    font-weight: 600;
+    background: #0f172a;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.7rem 1.15rem;
+    border-radius: 6px;
+    border: 1px solid #0f172a;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.collab-btn:hover {
+    background: var(--accent);
+    border-color: var(--accent);
 }
 
 .site-header {
@@ -426,20 +554,49 @@ audio {
     font-size: 0.95rem;
 }
 
+/* Standardized Footer & AIA Acknowledgement */
 .site-footer {
     border-top: 1px solid var(--border);
-    padding: 1.75rem 0;
+    background: #f1f5f9;
+    padding: 2rem 0;
     text-align: center;
     font-size: 0.86rem;
     color: var(--muted);
 }
 
+.footer-author {
+    color: var(--ink);
+}
+
 .footer-sub {
-    margin-top: 0.3rem;
+    margin-top: 0.35rem;
     font-size: 0.8rem;
+}
+
+.footer-ack {
+    max-width: 780px;
+    margin: 0.85rem auto 0.65rem;
+    padding: 0.65rem 1rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.79rem;
+    color: #334155;
+    line-height: 1.5;
+}
+
+.ack-label {
+    font-family: var(--mono);
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.footer-copy {
+    margin-top: 0.45rem;
 }
 
 .footer-sub a {
     color: var(--accent);
     text-decoration: none;
 }
+
